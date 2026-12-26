@@ -50,6 +50,11 @@ by the client, and the plural forms `_zero` / `_one` / `_other` map onto the
 donation details shown in the support box. The client polls it hourly and
 falls back to the `raw.githubusercontent.com` copy when the CDN is unreachable.
 
+Both copies are served from this repository, so a change takes effect once the
+CDN has picked it up — jsdelivr serves a branch from its cache, so a new
+commit is not necessarily visible at once. The `raw.githubusercontent.com` copy
+has no such delay.
+
 ## Licence
 
 GNU General Public License v3.0 or later, matching IrisGram Desktop.
